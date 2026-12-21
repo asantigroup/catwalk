@@ -5,7 +5,7 @@
   "api_endpoint": "https://api.mistral.ai/v1",
   "type": "completions",
   "default_large_model_id": "mistral-large-4-0",
-  "default_small_model_id": "mistral-small-4-0-26-03",
+  "default_small_model_id": "mistral-small-2603",
   "models": [
     {
       "id": "mistral-large-4-0",
@@ -25,7 +25,7 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "mistral-small-4-0-26-03",
+      "id": "mistral-small-2603",
       "name": "Mistral Small 4",
       "pricing": { "input": 0.15, "output": 0.6, "cache_hit": 0.015 },
       "context_window": 262144,
@@ -59,7 +59,16 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "ministral-3-14b-25-12",
+      "id": "magistral-medium-latest",
+      "name": "Magistral Medium",
+      "pricing": { "input": 2.0, "output": 5.0, "cache_hit": 0.2 },
+      "context_window": 262144,
+      "default_max_tokens": 131072,
+      "reasoning": { "thinking": "always" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "ministral-14b-2512",
       "name": "Ministral 3 14B",
       "pricing": { "input": 0.2, "output": 0.2, "cache_hit": 0.02 },
       "context_window": 262144,
@@ -68,7 +77,7 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "ministral-3-8b-25-12",
+      "id": "ministral-8b-2512",
       "name": "Ministral 3 8B",
       "pricing": { "input": 0.15, "output": 0.15, "cache_hit": 0.015 },
       "context_window": 262144,
@@ -77,10 +86,10 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "ministral-3-3b-25-12",
+      "id": "ministral-3b-2512",
       "name": "Ministral 3 3B",
       "pricing": { "input": 0.1, "output": 0.1, "cache_hit": 0.01 },
-      "context_window": 262144,
+      "context_window": 131072,
       "default_max_tokens": 52428,
       "reasoning": { "thinking": "never" },
       "capabilities": { "vision": true, "audio": false }
