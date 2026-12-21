@@ -16,6 +16,9 @@ var alibabaSingaporeConfig []byte
 //go:embed configs/asanti.json
 var asantiConfig []byte
 
+//go:embed configs/mistral.json
+var mistralConfig []byte
+
 //go:embed configs/opencode-go.json
 var openCodeGoConfig []byte
 
@@ -45,6 +48,7 @@ var providerRegistry = []ProviderFunc{
 
 	// The remaining will be in alphabetical order.
 	alibabaSingaporeProvider,
+	mistralProvider,
 	openCodeGoProvider,
 	openCodeZenProvider,
 	openRouterProvider,
@@ -80,6 +84,10 @@ func alibabaSingaporeProvider() catwalk.Provider {
 
 func asantiProvider() catwalk.Provider {
 	return loadProviderFromConfig(asantiConfig)
+}
+
+func mistralProvider() catwalk.Provider {
+	return loadProviderFromConfig(mistralConfig)
 }
 
 func openCodeGoProvider() catwalk.Provider {

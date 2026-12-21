@@ -75,6 +75,7 @@ const (
 	InferenceProviderMoonshot         InferenceProvider = "moonshot"
 	InferenceProviderUmans            InferenceProvider = "umans"
 	InferenceProviderAsanti           InferenceProvider = "asanti"
+	InferenceProviderMistral          InferenceProvider = "mistral"
 )
 
 // Provider represents an AI provider configuration.
@@ -217,6 +218,7 @@ func KnownProviders() []InferenceProvider {
 		InferenceProviderZAI,
 		InferenceProviderUmans,
 		InferenceProviderAlibabaSingapore,
+		InferenceProviderMistral,
 		InferenceProviderOpenCodeGo,
 		InferenceProviderOpenCodeZen,
 		InferenceProviderOpenRouter,

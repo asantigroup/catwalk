@@ -1,0 +1,89 @@
+{
+  "name": "Mistral",
+  "id": "mistral",
+  "api_key": "$MISTRAL_API_KEY",
+  "api_endpoint": "https://api.mistral.ai/v1",
+  "type": "completions",
+  "default_large_model_id": "mistral-large-4-0",
+  "default_small_model_id": "mistral-small-4-0-26-03",
+  "models": [
+    {
+      "id": "mistral-large-4-0",
+      "name": "Mistral Large 4",
+      "pricing": { "input": 0.7, "output": 2.1, "cache_hit": 0.07 },
+      "context_window": 1048576,
+      "default_max_tokens": 131072,
+      "reasoning": {
+        "thinking": "always",
+        "effort_levels": [
+          { "value": "low", "display": "Low" },
+          { "value": "medium", "display": "Medium" },
+          { "value": "high", "display": "High" }
+        ],
+        "default_effort_level": "high"
+      },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "mistral-small-4-0-26-03",
+      "name": "Mistral Small 4",
+      "pricing": { "input": 0.15, "output": 0.6, "cache_hit": 0.015 },
+      "context_window": 262144,
+      "default_max_tokens": 104857,
+      "reasoning": {
+        "thinking": "toggleable",
+        "effort_levels": [
+          { "value": "none", "display": "None" },
+          { "value": "high", "display": "High" }
+        ],
+        "default_effort_level": "high"
+      },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "pricing": { "input": 0.21, "output": 0.6, "cache_hit": 0.025 },
+      "context_window": 1048576,
+      "default_max_tokens": 262144,
+      "reasoning": { "thinking": "always" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "pricing": { "input": 0.105, "output": 0.3, "cache_hit": 0.0125 },
+      "context_window": 1048576,
+      "default_max_tokens": 262144,
+      "reasoning": { "thinking": "always" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "ministral-3-14b-25-12",
+      "name": "Ministral 3 14B",
+      "pricing": { "input": 0.2, "output": 0.2, "cache_hit": 0.02 },
+      "context_window": 262144,
+      "default_max_tokens": 104857,
+      "reasoning": { "thinking": "never" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "ministral-3-8b-25-12",
+      "name": "Ministral 3 8B",
+      "pricing": { "input": 0.15, "output": 0.15, "cache_hit": 0.015 },
+      "context_window": 262144,
+      "default_max_tokens": 104857,
+      "reasoning": { "thinking": "never" },
+      "capabilities": { "vision": true, "audio": false }
+    },
+    {
+      "id": "ministral-3-3b-25-12",
+      "name": "Ministral 3 3B",
+      "pricing": { "input": 0.1, "output": 0.1, "cache_hit": 0.01 },
+      "context_window": 262144,
+      "default_max_tokens": 52428,
+      "reasoning": { "thinking": "never" },
+      "capabilities": { "vision": true, "audio": false }
+    }
+  ]
+}
